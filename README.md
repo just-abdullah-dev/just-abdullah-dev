@@ -14,9 +14,9 @@ A city-wide delivery platform for Haripur, Pakistan, which I founded with a frie
   - 🍎 [App Store](https://apps.apple.com/pk/app/gatetak/id6812723416)
 
 ## 💼 Experience
-- **Full Stack Developer, Peregrine Ventures AI (2025–2026):** B2B veterinary ordering platform for 50+ clinics, dynamic pricing engine, telehealth platform with video calls and AI visit summaries
-- **Full Stack Developer, Inostrik (2025):** Supabase CMS and an events and voucher platform with QR redemption
-- **Full Stack Developer, Raqqamiyya / Nigotis (2024–2025):** accounting and business management system with invoicing, payroll, and RBAC
+- **Full Stack Developer, [Peregrine Ventures AI](https://peregrinesuite.ai/) (2025–2026):** B2B veterinary ordering platform for 50+ clinics, dynamic pricing engine, telehealth platform with video calls and AI visit summaries
+- **Full Stack Developer, [Inostrik](https://www.inostrik.com/) (2025):** Supabase CMS and an events and voucher platform with QR redemption
+- **Full Stack Developer, [Nigotis](https://nigotis.com) (2024–2025):** accounting and business management system with invoicing, payroll, and RBAC
 
 ## 🛠️ Tech Stack
 - **Languages:** TypeScript, JavaScript, Python, HTML, CSS
@@ -33,7 +33,7 @@ Building GateTak and exploring AI/ML and computer vision.
 I'm open to full-stack roles, remote work, and talking with founders and builders.
 - 🌐 [Portfolio](https://just-abdullah-1.vercel.app)
 - 💼 [LinkedIn](https://www.linkedin.com/in/just-abdullah-/)
-- 📧 just.abdullah.dev@gmail.com
+- 📧 [just.abdullah.dev@gmail.com](mailto:just.abdullah.dev@gmail.com)
 
 ## 🗣️ Languages
 English • Urdu • Arabic
