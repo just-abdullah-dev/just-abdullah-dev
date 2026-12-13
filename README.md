@@ -6,7 +6,7 @@ I build web apps, mobile apps, and SaaS products with Next.js, React Native, Typ
 ---
 
 ## 🚀 Founder: GateTak
-A city-wide delivery platform for Haripur, Pakistan, which I co-founded and built as the full-stack lead.
+A city-wide delivery platform for Haripur, Pakistan, which I founded with a friend and built as the full-stack lead.
 - 3 React Native apps (customer, rider, vendor) + a Next.js admin panel
 - Backend on Supabase (PostgreSQL)
 - Live on both stores:
