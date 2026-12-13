@@ -13,11 +13,6 @@ A city-wide delivery platform for Haripur, Pakistan, which I founded with a frie
   - 📱 [Google Play](https://play.google.com/store/apps/details?id=com.gatetak.customer)
   - 🍎 [App Store](https://apps.apple.com/pk/app/gatetak/id6812723416)
 
-## 🤖 AI Work
-- **Sehat-AI (final year project):** a mobile app that detects TB and pneumonia from chest X-rays, using CNN models (MobileNetV2, EfficientNetB3, DenseNet121), Grad-CAM explanations, a FastAPI backend, and React Native
-- **RankIQ:** an SEO intelligence SaaS with Claude AI integration and tiered subscriptions
-- **Telehealth AI features:** AI transcription and automated visit summaries using LLM integration
-
 ## 💼 Experience
 - **Full Stack Developer, [Peregrine Ventures AI](https://peregrinesuite.ai/) (2025–2026):** B2B veterinary ordering platform for 50+ clinics, dynamic pricing engine, telehealth platform with video calls and AI visit summaries
 - **Full Stack Developer, [Inostrik](https://www.inostrik.com/) (2025):** Supabase CMS and an events and voucher platform with QR redemption
@@ -31,6 +26,10 @@ A city-wide delivery platform for Haripur, Pakistan, which I founded with a frie
 - **Databases:** PostgreSQL, MySQL, MongoDB, Supabase, Prisma
 - **AI/ML:** LLM integration, computer vision, CNN models, Grad-CAM
 - **Tools:** Git, Docker, Vercel, AWS S3
+
+## 🤖 AI Work
+- **Sehat-AI (final year project):** a mobile app that detects TB and pneumonia from chest X-rays, using CNN models (MobileNetV2, EfficientNetB3, DenseNet121), Grad-CAM explanations, a FastAPI backend, and React Native
+- **Telehealth AI features:** AI transcription and automated visit summaries using LLM integration
 
 ## 🌱 Currently
 Building GateTak and going deeper into AI/ML, computer vision, and LLM-powered products.
